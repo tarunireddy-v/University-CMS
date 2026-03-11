@@ -1,3 +1,17 @@
+# University Complaint Management System
+
+A role-based complaint management system for universities.
+
+Roles:
+- Student
+- Admin
+- Coordinator
+
+Features:
+- Complaint submission
+- Complaint assignment
+- Resolution tracking
+- Reports dashboard
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
